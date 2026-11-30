@@ -1,0 +1,1 @@
+{"description":"One-Line Tech Roast — a single tech-roast one-liner written to /output/entry.txt","license":"MIT","main":"main.ts","name":"makefun-tech-roast","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
